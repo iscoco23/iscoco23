@@ -12,8 +12,5 @@ Here are some ideas to get you started:
 - 🌱 I’m currently learning DevOps
 - 👯 I’m looking to collaborate on ...
 -->
-- 📫 How to reach me: jackykwok2000@gmail.com
-
-
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=iscoco23&show_icons=true&theme=transparent)
