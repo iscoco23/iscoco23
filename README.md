@@ -1,16 +1,27 @@
-### Hi there 👋
+# Hi, I'm Jacky Kwok 👋
 
-I am Jacky Kwok from Hong Kong, and I am a Computer Science graduate of [the Chinese University of Hong Kong](https://www.cuhk.edu.hk/chinese/index.html). I enjoy learning new technology in general. I like cyber security topics during my university studies.
+Computer Science graduate from The Chinese University of Hong Kong, interested in **Cloud Infrastructure, DevOps and Cloud Security**.
 
-<!--
-**iscoco23/iscoco23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have experience in software development and have been building my knowledge of AWS infrastructure, Infrastructure as Code (IaC) and CI/CD automation through practical projects.
 
-Here are some ideas to get you started:
---> 
-<!-- 
-- 🔭 I’m currently working on 
-- 🌱 I’m currently learning DevOps
-- 👯 I’m looking to collaborate on ...
--->
+Currently focusing on **DevSecOps, cloud security and container security**.
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=iscoco23&show_icons=true&theme=transparent)
+## ☁️ Certifications
+
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Developer – Associate
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+
+## 🛠️ Technologies & Tools
+
+- **Cloud:** AWS, Microsoft Azure
+- **Infrastructure as Code:** Terraform
+- **CI/CD:** GitHub Actions
+- **Security:** AWS IAM, OIDC, IAM least-privilege access
+- **Programming:** Python, Java, JavaScript, C#
+- **Currently Learning:** Docker, Kubernetes, Container Security
+
+## 🔗 Links
+
+- [Portfolio](https://iscoco23.github.io/)
+- [GitHub](https://github.com/iscoco23)
